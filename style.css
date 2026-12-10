@@ -1,0 +1,52 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,100..800;1,100..800&display=swap");
+
+* {
+  padding: 0;
+  margin: 0;
+  outline: none;
+  box-sizing: border-box;
+  font-family: "JetBrains Mono", monospace;
+}
+body {
+  height: 100dvh;
+  font-family: "JetBrains Mono", monospace;
+
+  justify-content: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding-inline: 8px;
+}
+/* root code ends */
+
+.num_form {
+  flex-direction: column;
+  display: flex;
+  gap: 15px;
+  max-width: 600px;
+  width: 100%;
+  letter-spacing: 0.09rem;
+  word-spacing: -0.25rem;
+}
+.num_form input {
+  font-weight: 700;
+  font-size: 17px;
+  border-radius: 50px;
+  height: 65px;
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  padding-inline: 25px;
+}
+.num_form button {
+  border-radius: 50px;
+  height: 55px;
+  backdrop-filter: blur(15px);
+  border: 1px solid rgba(0, 0, 0, 0.15);
+  background-color: rgba(0, 0, 0, 0.03);
+  color: #1a1a1a;
+  font-size: 17px;
+  font-weight: 700;
+}
+.num_form button:hover {
+  background-color: rgba(0, 0, 0, 0.05);
+}
+/* num_form code ends */
